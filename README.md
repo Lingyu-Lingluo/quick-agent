@@ -12,7 +12,7 @@ A minimal CLI agent that talks to an OpenAI-compatible LLM API and can run bash 
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Lingyu-Lingluo/quick-agent.git
 cd quick-agent
 ```
 
